@@ -51,4 +51,4 @@ Para: revisar en cualquier momento mis ofertas creadas y si hubo alguna nueva po
 
 Para el diagrama se optó por enseñar la funcionalidad que involucra mas movimiento entre las tres capas (FrontEnd, BackEnd y Base de datos) al incluir las tres entidades mas importantes en el proyecto las cuales son el usuario ofertante, una oferta creada por ese mismo usuario y el usuario que se postula en la oferta.
 
-<img width="1878" height="2530" alt="Diagrama de clases bastante final" src="https://github.com/user-attachments/assets/67c84775-8e0a-4116-916b-7a4e66f752ac" />
+<img width="2010" height="2130" alt="Diagrama de clases bastante final" src="https://github.com/user-attachments/assets/67c84775-8e0a-4116-916b-7a4e66f752ac" />
