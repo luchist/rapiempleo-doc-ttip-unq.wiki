@@ -11,5 +11,7 @@ Quiero: realizar búsquedas avanzadas sobre las ofertas de trabajo
 Para: solo visualizar las ofertas que sean acorde a mis preferencias
 
 Criterios de Aceptación:
-
+* Realizar búsquedas por cualquiera de los siguientes parámetros: Ubicación, Modadalidad, Título o Empresa
+* Se pueden realizar búsquedas utilizando cualquier combinación posible de los parámetros
+* 
 ***
