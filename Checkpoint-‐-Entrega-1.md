@@ -97,13 +97,16 @@ Primera iteración de la página del ofertante, durante el sprint se tomo la dec
 
 ***
 
-### Caso de uso 7 - Notificaciones a usuario
+### Caso de uso 7 - Notificaciones a usuario Ofertante
 
-**Como:** <br />
-**Quiero:** <br/>
-**Para:** 
+**Como:** usuario ofertante <br />
+**Quiero:** tener una sección dedicada para mis notificaciones <br/>
+**Para:** tener una seccion centralizada y fácil de ubicar para revisar las últimas notificaciones disponibles
 
 **Criterios de aceptación**
+* Dicho sector debe tener un scroll para subir y bajar viendo todas las notificaciones
+* Cada notificación se puede eliminar de la lista por parte del usuario
+* Las notificaciones a recibir son de postulaciones hechas a mis ofertas
 
 ***
 ## Decisiones tomadas durante el sprint
