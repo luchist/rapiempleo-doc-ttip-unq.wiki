@@ -97,7 +97,7 @@ Primera iteración de la página del ofertante, durante el sprint se tomo la dec
 
 ***
 
-Caso de uso 7 - Notificaciones a usuario
+### Caso de uso 7 - Notificaciones a usuario
 
 **Como:** <br />
 **Quiero:** <br/>
@@ -107,3 +107,23 @@ Caso de uso 7 - Notificaciones a usuario
 
 ***
 ## Decisiones tomadas durante el sprint
+
+- Pasamos por varias iteraciones para el perfil del Ofertante, como se puede ver en el mockup, pero al final optamos por separar las Notificaciones
+del perfil y mostrarlas directamente en el sidebar. Esto nos ayudo tambien al implementar las notificaciones para el Postulante reutilizando el mismo
+componente.
+
+- En un principio pensamos almacenar los archivos PDF directamente en nuestra base de datos MySQL, pero al experimentar problemas en la implementacion optamos
+por almacenarlos en el filesystem y en nuestra base de datos guardar los paths a los mismos.
+Esto ultimo llevo a que realizaramos mas chequeos y validaciones sobre el acceso a los archivos, que agrego algo de complejidad.
+
+- De momento, decidimos bloquear el acceso de archivos para Postulantes que no sean el mismo que subio el archivo y permitimos el acceso para Ofertantes, ya que
+este necesita acceder a la lista de CVs de las Ofertas.
+
+- Para visualizar los curriculum, solo estamos tomando como validos archivos PDF que podemos mostrar en un modal usando la libreria react-pdf.
+Agregamos varios tipos de validaciones para garantizar que no se puedan subir otros tipos de archivos.
+
+- Para la nueva vista de Tablero, durante la planning optamos por realizar una implementacion basica mostrando las columnas de estado y que al postularse, estas se agreguen
+con estado "Aceptado", sin posibilidad de cambiar los estados de postulaciones para este sprint.
+Para poder visualizar algunas postulaciones con diferentes estados, estamos cargando postulaciones usando un initializer.
+
+- Por ultimo, tomamos como regla de negocio que un usuario solo puede tener uno de los dos roles con su email registrado.
