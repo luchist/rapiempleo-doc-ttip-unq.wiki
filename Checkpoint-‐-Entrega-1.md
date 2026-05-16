@@ -109,6 +109,19 @@ Primera iteración de la página del ofertante, durante el sprint se tomo la dec
 * Las notificaciones a recibir son de postulaciones hechas a mis ofertas
 
 ***
+
+### Caso de uso 8 - Notificaciones a usuario Postulante
+
+**Como:** usuario en busca de trabajo <br />
+**Quiero:** ver una notificacion cuando un Ofertante revisa mi CV <br/>
+**Para:** tener avances de mi postulacion
+
+**Criterios de aceptación**
+* Se muestra una notificacion cuando el dueño de la Oferta ve el CV asociado a mi Postulacion
+* Las notificaciones se muestran en un panel abierto en el sidebar
+* Cada notificación se puede eliminar de la lista por parte del usuario
+
+***
 ## Decisiones tomadas durante el sprint
 
 - Pasamos por varias iteraciones para el perfil del Ofertante, como se puede ver en el mockup, pero al final optamos por separar las Notificaciones
