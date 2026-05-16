@@ -50,6 +50,38 @@ como por defecto
 
 ***
 
-### Caso de uso 4 -
+### Caso de uso 4 - Login de usuario
+**Como:** usuario de la aplicación<br/>
+**Quiero:** realizar un logueo a mi cuenta en la página<br/>
+**Para:** acceder a mi perfil propio y a las acciones correspondientes al usuario
+
+**Criterios de aceptación**
+* Debe haber una página de Login con un formulario a rellenar de email y contraseña
+* Los campos deben dar un aviso al usuario en caso de dejarlos en blanco
+* Debe indicar un mensaje de error en caso de que el email ingresado no corresponda a una cuenta ya registrada
+* Debe indicar un mensaje de error en caso de que la contraseña ingresada no corresponda con el email ingresado
+
+***
+
+### Caso de uso 5 - Visualizar las postulaciones realizadas 
+**Como:** usuario ofertante <br/>
+**Quiero:** revisar los CV de los usuarios que se postularon a mis ofertas <br/>
+**Para:** informarme de los postulantes interesados en mi oferta de trabajo
+
+**Criterios de aceptación**
+* Debe haber una sección dedicada a la revisión de los CVs de postulantes indicando al usuario como acceder los Curriculums
+correspondientes a cada oferta
+* Debe haber una sección dedicada a las ofertas creadas por el usuario ofertante
+* Al colocar el mouse sobre una oferta se abre un panel con varios botones a disposición del usuario : 
+Uno de los botones permite al usuario revisar la oferta seleccionada en detalle
+Y Otro botón abre la sección de visualización de CVs de la oferta seleccionada
+* Al seleccionar una postulación en la sección correspondientes a los curriculums se abre un modal con el CV utilizado al realizar al postulación
+
+**Mock-Up**
+Primera iteración de la página del ofertante, durante el sprint se tomo la decisión de desplazar las notificaciones del perfil dejando solo el visor de postulaciones en la sector izquierdo de la página.
+
+<img width="631" height="429" alt="OfertantePagina" src="https://github.com/user-attachments/assets/c5e11679-3f98-468b-9ab6-23722b9df1af" />
+
+***
 
 ## Decisiones tomadas durante el sprint
