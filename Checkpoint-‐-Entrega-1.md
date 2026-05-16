@@ -51,8 +51,8 @@ como por defecto
 ***
 
 ### Caso de uso 4 - Login de usuario
-**Como:** usuario de la aplicación<br/>
-**Quiero:** realizar un logueo a mi cuenta en la página<br/>
+**Como:** usuario de la aplicación <br/>
+**Quiero:** realizar un logueo a mi cuenta en la página <br/>
 **Para:** acceder a mi perfil propio y a las acciones correspondientes al usuario
 
 **Criterios de aceptación**
@@ -84,4 +84,26 @@ Primera iteración de la página del ofertante, durante el sprint se tomo la dec
 
 ***
 
+### Caso de uso 6 - Vista de Board con estados de Postulaciones
+
+**Como:** usuario en busca de empleo <br/>
+**Quiero:** tener acceso a una vista de tablero <br/>
+**Para:** ver el estado de mis postulaciones realizadas
+
+**Criterios de aceptación**
+* Se muestran 5 columnas con diferentes estados de Ofertas
+* Las ofertas se agrupan segun su estado
+* Se muestran cards para cada oferta mostrando el titulo, empresa, modalidad y rango de salario ofrecido
+
+***
+
+Caso de uso 7 - Notificaciones a usuario
+
+**Como:** <br />
+**Quiero:** <br/>
+**Para:** 
+
+**Criterios de aceptación**
+
+***
 ## Decisiones tomadas durante el sprint
