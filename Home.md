@@ -7,3 +7,6 @@ https://github.com/luchist/rapiempleo-doc-ttip-unq/wiki/Prueba-de-Concepto
 
 - Checkpoint Entrega 1: 
 https://github.com/luchist/rapiempleo-doc-ttip-unq/wiki/Checkpoint-%E2%80%90-Entrega-1
+
+- Checkpoint Entrega 2:
+https://github.com/luchist/rapiempleo-doc-ttip-unq/wiki/Checkpoint-%E2%80%90-Entrega-2
