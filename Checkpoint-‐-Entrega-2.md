@@ -27,6 +27,7 @@
 - Se abre una ventana de seleccion de archivos que permite tipos JPG, JPEG y PNG como de maximo 5 MB
 - Se debe informar los tipos de archivo permitidos y el tamaño permitido al usuario
 - Al hacer clic en un archivo valido y darle al boton de Aceptar la imagen se setea como imagen de perfil
+- Si el usuario ya tenia una imagen de perfil, la nueva imagen reemplaza la anterior
 
 ***
 
