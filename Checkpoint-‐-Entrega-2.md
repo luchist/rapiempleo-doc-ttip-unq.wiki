@@ -1,5 +1,9 @@
 ## Nuevas funcionalidades de este sprint
+Tras  varias discusiones sobre el tiempo que se tendría durante este sprint se optó por centrarse en aplicar de forma inmediata el feedback recibido en la 'Entrega 1' lo cual redujo el resto de posibles funcionalidades a implementar en el reducido tiempo del sprint.
 
+Por tanto, las funcionalidades que se abordaron en este caso con un impacto visual en el proyecto fueron, la modificación de la página de login y la incorporación de una página de registro para los dos tipos de usuario, el poder agregar una foto de perfil en la página del postulante, el movimiento libre de las tarjetas de postulaciones del usuario postulante y la acción de marcar los CVs recibidos del lado del ofertante para generar nuevas notificaciones a su vez.
+
+Como foco secundario, se decidió abordar dos tareas a implementar que solo afectarían al desarrollo a futuro como es incorporar tests de funcionalidades nuevas y pasadas a forma de no descuidar dicho aspecto, y por otro lado, la implementación de 'Roles' para incorporar una capa de seguridad para los accesos a los archivos de cada usuario.
 
 
 ## Casos de uso abordados
