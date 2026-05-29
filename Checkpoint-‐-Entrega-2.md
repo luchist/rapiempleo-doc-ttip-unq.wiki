@@ -16,12 +16,17 @@
  
 *** 
 
-### Caso de uso 2 -
-**Como:** <br/>
-**Quiero:** <br/>
-**Para:**
+### Caso de uso 2 - Subir una imagen de perfil
+**Como:** usuario de la aplicacion<br/>
+**Quiero:** tener una imagen de perfil<br/>
+**Para:** tener un identificador para mi cuenta
 
 **Criterios de aceptación**
+- Se agrega un icono de camara fotografica centrado en el espacio de perfil de usuario
+- Se muestra una leyenda “Subir imagen de perfil (JPG, JPEG, PNG)“ al hacer hover sobre el icono
+- Se abre una ventana de seleccion de archivos que permite tipos JPG, JPEG y PNG como de maximo 5 MB
+- Se debe informar los tipos de archivo permitidos y el tamaño permitido al usuario
+- Al hacer clic en un archivo valido y darle al boton de Aceptar la imagen se setea como imagen de perfil
 
 ***
 
