@@ -44,7 +44,7 @@ Como foco secundario, se decidió abordar dos tareas a implementar que solo afec
 - Debe haber 3 campos a rellenar para el usuario: Nombre, email y contraseña.
 - Debe haber una validación indicando que debe rellenarse los tres campos para completar el registro
 - Debe haber una validación que indique cuando se considere al mail ingresado como inválido que será cuando:
- > No posea el símbolo de '@', o sea el carácter con el que inicie o finalice el mail
+ No posea el símbolo de '@', o que el símoblo '@' sea el carácter con el que inicie o finalice el mail
 - Debe haber una validación indicando cuando la contraseña ingresada no cumple un mínimo de 8 carácteres
 - Debe haber una validación que indique cuando la contraseña ingresada no cumple con la regla de contener al menos una minúscula, una mayúscula y un número
 - Debe haber un mensaje de error visible al usuario cuando intenta registrarse con un email ya utilizado por un usuario anteriormente
@@ -68,7 +68,7 @@ Como foco secundario, se decidió abordar dos tareas a implementar que solo afec
 - Como segunda instancia del registro debe 3 campos a rellenar para el usuario: Nombre, email y contraseña.
 - Debe haber una validación indicando que debe rellenarse los tres campos para completar el registro
 - Debe haber una validación que indique cuando se considere al mail ingresado como inválido que será cuando:
- > No posea el símbolo de '@', o que el símoblo '@' sea el carácter con el que inicie o finalice el mail
+  No posea el símbolo de '@', o que el símoblo '@' sea el carácter con el que inicie o finalice el mail
 - Debe haber una validación indicando cuando la contraseña ingresada no cumple un mínimo de 8 carácteres
 - Debe haber una validación que indique cuando la contraseña ingresada no cumple con la regla de contener al menos una minúscula, una mayúscula y un número
 - Debe haber una validación indicando que no se puede realizar un registro si no se verifico el negocio asociado anteriormente
