@@ -1,5 +1,5 @@
 ## Nuevas funcionalidades de este sprint
-Tras  varias discusiones sobre el tiempo que se tendría durante este sprint se optó por centrarse en aplicar de forma inmediata el feedback recibido en la 'Entrega 1' lo cual redujo el resto de posibles funcionalidades a implementar en el reducido tiempo del sprint.
+Tras discutir sobre el tiempo que se tendría durante este sprint se optó por centrarse en aplicar de forma inmediata el feedback recibido en la 'Entrega 1' lo cual redujo el resto de posibles funcionalidades a implementar en el reducido tiempo del sprint.
 
 Por tanto, las funcionalidades que se abordaron en este caso con un impacto visual en el proyecto fueron, la modificación de la página de login y la incorporación de una página de registro para los dos tipos de usuario, el poder agregar una foto de perfil en la página del postulante, el movimiento libre de las tarjetas de postulaciones del usuario postulante y la acción de marcar los CVs recibidos del lado del ofertante para generar nuevas notificaciones a su vez.
 
@@ -118,3 +118,7 @@ Como foco secundario, se decidió abordar dos tareas a implementar que solo afec
 
 ***
 ## Decisiones tomadas durante el sprint
+
+* Como primera iteración y un poco con dudas entre una página de registro aparte del login y una versión con ambos formularios visibles al usuario en una página, se optó por la segunda opción. Tras el feedback recibido durante el primer checkpoint del sprint se comprendió que no fue una decisión acertada y con fundamentos, por lo que se tomó la decisión de añadir una solapa en la página de login para intercambiar entre el formulario de login y de registro.
+
+* Otra de los puntos destacados durante la checkpoint fue el registro del ofertante y que debido a sus caracteristicas y por una cuestión de seguridad debería poseer un registro más especifico y por tanto no podría compartir el mismo espacio que el registro convencional. Por ende se realizo una separación entre ambos registros, con un formulario y una página especifica para el registro que puede accederse desde la página de login inicial
