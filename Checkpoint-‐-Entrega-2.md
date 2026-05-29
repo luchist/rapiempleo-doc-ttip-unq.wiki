@@ -35,7 +35,49 @@ Como foco secundario, se decidió abordar dos tareas a implementar que solo afec
 
 ***
 
-### Caso de uso 3 -
+### Caso de uso 3 - Página de registro
+**Como:** usuario en busca de trabajo <br/>
+**Quiero:** realizar un registro con mis datos básicos <br/>
+**Para:** tener un perfil y acceso a la página para postularme a las ofertas disponibles
+
+**Criterios de aceptación**
+- Debe haber 3 campos a rellenar para el usuario: Nombre, email y contraseña.
+- Debe haber una validación indicando que debe rellenarse los tres campos para completar el registro
+- Debe haber una validación que indique cuando se considere al mail ingresado como inválido que será cuando:
+ > No posea el símbolo de '@', o sea el carácter con el que inicie o finalice el mail
+- Debe haber una validación indicando cuando la contraseña ingresada no cumple un mínimo de 8 carácteres
+- Debe haber una validación que indique cuando la contraseña ingresada no cumple con la regla de contener al menos una minúscula, una mayúscula y un número
+- Debe haber un mensaje de error visible al usuario cuando intenta registrarse con un email ya utilizado por un usuario anteriormente
+- Debe haber un botón de 'Registrar' para finalizar el registro
+- Debe haber un mensaje tras finalizar el registro que indique al usuario que se registró exitosamente.
+***
+
+### Caso de uso 4 - Página de Registro ofertante
+**Como:** usuario que ofrece puestos de trabajo <br/>
+**Quiero:** realizar un registro con los datos de mi emrpesa asociada <br/>
+**Para:** acceder a la página web, poder publicar ofertas de empleo y recibir postulantes
+
+**Criterios de aceptación**
+- El registro se debe dividir en dos instancias, una para los datos de la empresa asociada y otra para los datos básicos del usuario
+- La primera instancia se compone de 3 campos a rellenar que son: Empresa, cuit y ubicación
+- Debe haber una validación indicando que debe rellenarse los tres campos antes de poder realizar la verificación de la empresa.
+- Debe haber un botón tras los 3 campos a rellenar para realizar la verificación
+- Debe haber un mensaje de error para el usuario en el caso de que los datos no pertenezcan a una empresa válida
+- Se debe mostrar al usuario por mensaje que la validación exitosa y a su vez inhabilitar el botón de verificación y la edición de los campos: empresa, cuit y ubicación
+
+- Como segunda instancia del registro debe 3 campos a rellenar para el usuario: Nombre, email y contraseña.
+- Debe haber una validación indicando que debe rellenarse los tres campos para completar el registro
+- Debe haber una validación que indique cuando se considere al mail ingresado como inválido que será cuando:
+ > No posea el símbolo de '@', o que el símoblo '@' sea el carácter con el que inicie o finalice el mail
+- Debe haber una validación indicando cuando la contraseña ingresada no cumple un mínimo de 8 carácteres
+- Debe haber una validación que indique cuando la contraseña ingresada no cumple con la regla de contener al menos una minúscula, una mayúscula y un número
+- Debe haber una validación indicando que no se puede realizar un registro si no se verifico el negocio asociado anteriormente
+- Debe haber un mensaje de error visible al usuario cuando intenta registrarse con un email ya utilizado por un usuario anteriormente
+- Debe haber un mensaje tras finalizar el registro que indique al usuario que se registró exitosamente.
+
+***
+
+### Caso de uso 5 -
 **Como:** <br/>
 **Quiero:** <br/>
 **Para:**
@@ -44,7 +86,7 @@ Como foco secundario, se decidió abordar dos tareas a implementar que solo afec
 
 ***
 
-### Caso de uso 4 -
+### Caso de uso 6 -
 **Como:** <br/>
 **Quiero:** <br/>
 **Para:**
