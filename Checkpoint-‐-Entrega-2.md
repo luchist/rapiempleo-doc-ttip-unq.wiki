@@ -77,10 +77,10 @@ Como foco secundario, se decidió abordar dos tareas a implementar que solo afec
 
 ***
 
-### Caso de uso 5 -
-**Como:** <br/>
-**Quiero:** <br/>
-**Para:**
+### Caso de uso 5 - Aceptar o rechazar postulantes
+**Como:** usuario a revisar CVs en mis ofertas<br/>
+**Quiero:** poder marcar los CVs recibidos según mi opinión br/>
+**Para:** indicar en futuras revisiones
 
 **Criterios de aceptación**
 
