@@ -71,7 +71,7 @@ Como foco secundario, se decidió abordar dos tareas a implementar que solo afec
   No posea el símbolo de '@', o que el símoblo '@' sea el carácter con el que inicie o finalice el mail
 - Debe haber una validación indicando cuando la contraseña ingresada no cumple un mínimo de 8 carácteres
 - Debe haber una validación que indique cuando la contraseña ingresada no cumple con la regla de contener al menos una minúscula, una mayúscula y un número
-- Debe haber una validación indicando que no se puede realizar un registro si no se verifico el negocio asociado anteriormente
+- Debe haber una validación indicando que no se puede realizar un registro si no se verifico anteriormente el negocio asociado al usuario a registrarse 
 - Debe haber un mensaje de error visible al usuario cuando intenta registrarse con un email ya utilizado por un usuario anteriormente
 - Debe haber un mensaje tras finalizar el registro que indique al usuario que se registró exitosamente.
 
