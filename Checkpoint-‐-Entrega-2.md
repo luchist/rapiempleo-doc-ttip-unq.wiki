@@ -97,7 +97,16 @@ Como foco secundario, se decidió abordar dos tareas a implementar que solo afec
 
 ***
 
-### Caso de uso 6 -
+### Caso de uso 6 - Mejoras de UX en página de Login
+**Como:** <br/>
+**Quiero:** <br/>
+**Para:**
+
+**Criterios de aceptación**
+
+***
+
+### Caso de uso 7 -
 **Como:** <br/>
 **Quiero:** <br/>
 **Para:**
