@@ -109,12 +109,18 @@ Como foco secundario, se decidió abordar dos tareas a implementar que solo afec
 - Debe incluirse un sector adicional informativo sobre las posibles acciones a realizar en la aplicación
 ***
 
-### Caso de uso 7 -
-**Como:** <br/>
-**Quiero:** <br/>
-**Para:**
+### Caso de uso 7 - Mejoras de UX para la gestión de CVs
+**Como: usuario de la aplicación** <br/>
+**Quiero:** visualizar el nombre de un CV y si este es mi favorito en el modal de visualización<br/>
+**Para:** tener mas facilidades a la hora de administrar y visualizar los CV
 
 **Criterios de aceptación**
+- En el modal de visualización de CV se muestra el nombre del archivo en la parte superior
+- En el modal de visualización de CV se muestra si el mismo esta seteado como favorito o no
+- En el modal de visualización de CV se puede setear el mismo como favorito haciendo clic sobre el icono, si este no es favorito
+- Se agregan leyendas al hacer hover sobre todos los botones del modal de visualización de CV
+- Al hacer hover sobre el icono de carga, se muestra una leyenda que aclare que solo pueden subirse archivos PDF
+- Para el modal de visualización de CV desde el perfil del Ofertante, se omite el botón de favorito
 
 ***
 ## Decisiones tomadas durante el sprint
