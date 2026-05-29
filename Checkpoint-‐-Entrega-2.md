@@ -45,3 +45,6 @@
 **Para:**
 
 **Criterios de aceptación**
+
+***
+## Decisiones tomadas durante el sprint
