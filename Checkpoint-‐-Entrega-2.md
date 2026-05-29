@@ -80,9 +80,20 @@ Como foco secundario, se decidió abordar dos tareas a implementar que solo afec
 ### Caso de uso 5 - Aceptar o rechazar postulantes
 **Como:** usuario a revisar CVs en mis ofertas<br/>
 **Quiero:** poder marcar los CVs recibidos según mi opinión br/>
-**Para:** indicar en futuras revisiones
+**Para:** saber en futuras sesiones mi consideración previa sobre cada CV
 
 **Criterios de aceptación**
+- En el visor de curriculums de la página de perfil del ofertante debajo de cada CV expuesto debe haber dos botones posibles a presionar
+- El botón de la derecha debe ser para indicar que el CV correspondiente se encuentra en consideración para el puesto
+- El botón izquierdo debe ser para indicar que el CV correspondiente ya no se tendrá en cuenta para el puesto sobre el que fue postulado.
+- Solo debe ser posible presionar uno de los botones, y tras presionar cualquiera de los dos botones ambos deben quedar inhabilitados
+- Tras ser presionado cualquiera de los dos botones el reborde del CV asociado debe cambiar de color acorde a la acción realizada, verde si se tendrá en cuenta en el futuro y rojo en el caso contrario
+- Tras presionarse uno de los botones el usuario que realizó la postulación con dicho CV debe recibir una notificación, indicando si lo tendrán en cuenta para la oferta o si en caso contrario ya no se tendrá en cuenta su postulación
+
+**Mock-up**
+
+<img width="684" height="480" alt="cv aceptado, rechazado" src="https://github.com/user-attachments/assets/3250b0d3-b7fa-4d54-96e4-25c3188a4dd0" />
+
 
 ***
 
