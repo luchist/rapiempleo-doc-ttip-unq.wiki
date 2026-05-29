@@ -98,12 +98,15 @@ Como foco secundario, se decidió abordar dos tareas a implementar que solo afec
 ***
 
 ### Caso de uso 6 - Mejoras de UX en página de Login
-**Como:** <br/>
-**Quiero:** <br/>
-**Para:**
+**Como:** usuario nuevo de la página<br/>
+**Quiero:** una página inicial informativa sobre la aplicación<br/>
+**Para:** saber con la información proporcionada de que se trata la página
 
 **Criterios de aceptación**
-
+- Debe encontrarse en logo y nombre de la aplicación en la parte superior de la página
+- Debe poder accederse al formulario de registro como postulante desde la página de login
+- Debe haber un acceso al formulario de registro como ofertante desde la página de login
+- Debe incluirse un sector adicional informativo sobre las posibles acciones a realizar en la aplicación
 ***
 
 ### Caso de uso 7 -
