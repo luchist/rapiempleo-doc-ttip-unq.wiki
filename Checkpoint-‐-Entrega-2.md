@@ -130,3 +130,5 @@ Como foco secundario, se decidió abordar dos tareas a implementar que solo afec
 * Otra de los puntos destacados durante la checkpoint fue el registro del ofertante y que debido a sus caracteristicas y por una cuestión de seguridad debería poseer un registro más especifico y por tanto no podría compartir el mismo espacio que el registro convencional. Por ende se realizo una separación entre ambos registros, con un formulario y una página especifica para el registro que puede accederse desde la página de login inicial.
 
 * Debido al imprevisto de la nueva funcionalidad para el registro del ofertante, se optó por solo implementar las bases para lo que podría ser una futura validación de empresas en un futuro sprint debido a la dificultades que podian recaer sin una mejor consideración de las posibles implementaciones.
+
+* Debido a la cantidad de ataques supply-chain en npm, decidimos manejar las librerias de Node utilizando pnpm para tener una capa adicional de seguridad. Este reemplaza a npm como manejador de paquetes y agrega opciones por defecto que impiden la ejecucion de codigo arbitrario durante preinstall o postinstall de librerias
