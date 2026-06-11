@@ -2,12 +2,13 @@
 
 ## Casos de uso abordados
 
-### Caso de uso 1 - 
+### Caso de uso 1 - Página de Creación de Oferta
 **Como:** Usuario Ofertante <br/>
 **Quiero:** Tener una pantalla de creacion de Oferta <br/>
 **Para:** informar y ofrecer un nuevo puesto de trabajo abierto en la empresa asociada a mi
 
 **Criterios de aceptación**
+- Se accede a la pantalla de creacion de Oferta desde un botón en el perfil de Ofertante
 - Campo de titulo, empresa, rango salarial, modalidad, ubicacion, descripcion
 - Empresa se deriva de la empresa asociada al Ofertante y no puede cambiarse
 - Modalidad ofrece un dropdown de los valores: Presencial, Remoto, Hibrido
