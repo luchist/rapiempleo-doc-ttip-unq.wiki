@@ -65,9 +65,23 @@ Por último, para ambos repositorios se planteó incorporar el CI automático.
 **Para:** tener todas las ofertas marcadas en un solo punto y poder revisarlas
 
 **Criterios de aceptación**
-- 
-- 
-- 
+- Debe haber una sección de visualización de ofertas favoritas en la parte inferior del perfil de postulante
+- Cuando no hay ofertas marcadas como favoritas se debe ver un mock-up en dicho sector enseñando como se visualizarán las ofertas favoritas de forma horizontal
+- Las ofertas marcadas como favoritas se verán con un formato de carta resumida en el sector de favoritos incluyendo los siguientes datos a visualizar: título, compañía, modalidad de trabajo, salario mínimo, salario máximo y el ícono de favorito
+- Al hacer click en una de las cartas el usuario entra a la página de la oferta seleccionada en detalle
+- El ícono de favorito en la carta es un botón que al ser presionado elimina la oferta como favorita eliminandola a su vez de su lista de favoritos.
+- Por debajo de las ofertas favoritas debe haber dos flechas, una en el extremo izquierdo y otra en el extremo derecho permitiendo al usuario mover el slide de ofertas a la izquierda y derecha respectivamente
+***
+
+### Caso de uso 5 - Mejoras de UX en perfil de ofertante
+**Como:** usuario ofertante<br/>
+**Quiero:** <br/>
+**Para:** tener una mayor cohesión entre todos los elementos de mi perfil
+
+**Criterios de aceptación**
+- Imagen de perfil alineada con el nombre de usuario y la empresa
+- Debe reemplazarse la representación de un CV en el visor del Ofertante por un SVG correspondiente 
+- Botones de aceptar y rechazar CV deben seguir el mismo estilo visual que la página del ofertante
 
 
 ## Decisiones tomadas durante el sprint
