@@ -21,15 +21,19 @@
  
 *** 
 
-### Caso de uso 2 - 
-**Como:** <br/>
-**Quiero:** <br/>
-**Para:**
+### Caso de uso 2 - Subir un archivo markdown al editar una Oferta
+**Como:** Usuario Ofertante <br/>
+**Quiero:** Tener la posibilidad de subir un archivo markdown al crear una Oferta <br/>
+**Para:** agilizar el proceso de creacion de Ofertas
 
 **Criterios de aceptación**
-- 
-- 
-- 
+- Se agrega un boton en el toolbar del editor markdown con un icono de “subir archivo”
+- El boton debe tener un tooltip y aria-label “Cargar archivo .md“
+- Al hacer clic sobre el boton se abre una pantalla de seleccion de archivos con un filtro para archivos markdown (.md)
+- Al seleccionar un archivo markdown, este se muestra automaticamente sobre el editor, reemplazando el contenido previo
+- Se puede proceder a editar el contenido mostrado en el editor normalmente, o hacer vista previa del mismo
+- Si se selecciona un archivo que no es markdown, se muestra un mensaje de error “Solo se permiten archivos .md“
+- Se debe sanitizar el input ante posible SQL injection o similares
 
 ***
 ## Decisiones tomadas durante el sprint
