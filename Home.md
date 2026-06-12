@@ -10,3 +10,6 @@ https://github.com/luchist/rapiempleo-doc-ttip-unq/wiki/Checkpoint-%E2%80%90-Ent
 
 - Checkpoint Entrega 2:
 https://github.com/luchist/rapiempleo-doc-ttip-unq/wiki/Checkpoint-%E2%80%90-Entrega-2
+
+- Checkpoint Entrega 3:
+https://github.com/luchist/rapiempleo-doc-ttip-unq/wiki/Checkpoint-%E2%80%90-Entrega-3
