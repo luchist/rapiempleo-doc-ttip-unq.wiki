@@ -36,6 +36,30 @@
 - Se debe sanitizar el input ante posible SQL injection o similares
 
 ***
+
+### Caso de uso 3 -
+**Como:** <br/>
+**Quiero:** <br/>
+**Para:** 
+
+**Criterios de aceptación**
+- 
+- 
+- 
+
+***
+
+### Caso de uso 4 -
+**Como:** <br/>
+**Quiero:** <br/>
+**Para:** 
+
+**Criterios de aceptación**
+- 
+- 
+- 
+
+
 ## Decisiones tomadas durante el sprint
 
 - Como parte de la creacion de Ofertas, se agrego un editor de markdown a traves de la libreria [react-md-editor](https://github.com/uiwjs/react-md-editor). Se optó por esta solucion al tener minimas dependencias, ser estable y estar en desarrollo activo. La libreria ofrece cierto grado de customizacion de la toolbar, modo preview y sanitizacion de inputs a traves de [rehype-sanitize](https://github.com/rehypejs/rehype-sanitize)
