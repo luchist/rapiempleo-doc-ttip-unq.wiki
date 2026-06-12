@@ -35,3 +35,7 @@
 ## Decisiones tomadas durante el sprint
 
 - Como parte de la creacion de Ofertas, se agrego un editor de markdown a traves de la libreria [react-md-editor](https://github.com/uiwjs/react-md-editor). Se optó por esta solucion al tener minimas dependencias, ser estable y estar en desarrollo activo. La libreria ofrece cierto grado de customizacion de la toolbar, modo preview y sanitizacion de inputs a traves de [rehype-sanitize](https://github.com/rehypejs/rehype-sanitize)
+
+- Como parte del setup de CI para los repositorio frontend se agregaron pasos de build, audit y lint.
+
+- Como parte del setup de CI para el repositorio backend, se agregaron pasos de build, test y chequeos de Kotlin con [Detekt](https://detekt.dev/)
