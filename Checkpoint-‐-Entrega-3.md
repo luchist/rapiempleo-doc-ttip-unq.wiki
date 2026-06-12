@@ -1,5 +1,15 @@
 ## Nuevas funcionalidades de este sprint
 
+Para este sprint decidimos incluir el desarrollo de una funcionalidad que si bien se consideraba fundamental para la aplicación, no planteamos incluirla hasta llegado a este punto ya habiendo investigado todo lo que contendría dicho elemento, siendo esta la 'Creación de una nueva oferta'.
+
+Debido a la extensión de dicha funcionalidad, se planteo repartir el desarrollo de forma que uno de los integrantes se pueda centrar únicamente en la función previamente dicha mientras el otro intergrante se enfoca en funcionalidades de una prioridad menor pero importantes para el usuario.
+
+Por tanto, en el desarrollo de este sprint se incluyo a su vez la posibilidad del usuario postulante de agregar o quitar ofertas favoritas que se pueden visualizar desde su perfil, el borrado de CVs subidos del postulante a forma de permitir liberar un spot para los curriculums y subir uno nuevo. Como añadido se decidió incorporar como tarea mejoras de UXs comentadas durante el feedback para la página del perfil del ofertante a modo de obtener una mayor cohesión entre todos los elementos.
+
+Por último, para ambos repositorios se planteó incorporar el CI automático.
+
+
+
 ## Casos de uso abordados
 
 ### Caso de uso 1 - Página de Creación de Oferta
@@ -37,22 +47,22 @@
 
 ***
 
-### Caso de uso 3 -
-**Como:** <br/>
-**Quiero:** <br/>
-**Para:** 
+### Caso de uso 3 - Agregar y quitar favoritos
+**Como:** usuario postulante<br/>
+**Quiero:** marcar ofertas vistas como favoritas<br/>
+**Para:** tener una marca distintiva sobre las ofertas interesantes para mi y visualizarlas en otra sección
 
 **Criterios de aceptación**
-- 
-- 
-- 
+- En la página principal de la aplicación, en cada tarjeta de oferta a visualizar debe haber un botón en la esquina inferior con forma de corazón que indica si es una oferta favorita o no
+- El botón con icono de corazón será visible con solo el contorno si no esta marcado como favorito, y se verá el corazón relleno del color escogido cuando la oferta este marcada como favorita.
+- Los usuarios ofertantes no serán capaces de ver el ícono para marcar como favorito ni marcar las ofertas como favoritas
 
 ***
 
-### Caso de uso 4 -
-**Como:** <br/>
-**Quiero:** <br/>
-**Para:** 
+### Caso de uso 4 - Ver ofertas favoritas en perfil
+**Como:** usuario postulante<br/>
+**Quiero:** visualizar todas mis ofertas favoritas<br/>
+**Para:** tener todas las ofertas marcadas en un solo punto y poder revisarlas
 
 **Criterios de aceptación**
 - 
