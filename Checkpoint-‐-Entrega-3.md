@@ -92,9 +92,10 @@ Por último, para ambos repositorios se planteó incorporar el CI automático.
 **Para:** liberar uno de los slots para CVs y subir uno nuevo
 
 **Criterios de aceptación**
-- 
-- 
-- 
+- En cada slot con un cv asociado debe haber un botón en la esquina con un ícono de una cruz
+- Al presionar el botón el slot debe liberarse automáticamente y eliminar el CV del secotr de slots.
+- Si el CV eliminado era el marcado como favorito, queda como favorito el primer CV disponible de los restantes.
+- En caso de solo haber un CV al momento de eliminarlo, no queda ningún CV como favorito para el usuario
 
 
 ## Decisiones tomadas durante el sprint
