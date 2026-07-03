@@ -38,28 +38,110 @@ Por último, se decidió incorporar al sprint funcionalidades/carácteristicas a
 
 ### Caso de uso 2 - Alertas de confirmación
 **Como:** usuario de la aplicación<br/>
-**Quiero:** <br/>
-**Para:** 
+**Quiero:** una confirmación para acciones sin deshacer<br/>
+**Para:** evitar posibles acciones a realizar por accidente
 
 **Criterios de aceptación**
-- 
-- 
-- 
+- Alertas se muestran en el centro de la pantalla siguiendo el estilo visual de la pagina
+- Debe aparacer un cartel indicando la acción que esta a punto de realizar y dos botones para indicar si se acepta la acción o se decide cancelar
+- Se muestra una alerta de confirmacion al realizar una postulacion
+- Se muestra una alerta de confirmacion al intentar eliminar un CV
+- Se muestra un mensaje de confirmacion al crear una oferta nueva
 
 ***
 
-### Caso de uso 3 - 
-**Como:** <br/>
-**Quiero:** <br/>
-**Para:** 
+### Caso de uso 3 - Edición de preferencias
+**Como:** usuario postulante<br/>
+**Quiero:** editar la sección de 'Mis preferencias' de mi perfil<br/>
+**Para:** cambiar los parámetros de búsqueda al realizar futuras búsquedas por IA
 
 **Criterios de aceptación**
-- 
+- Debe haber un botón en la esquina superior del campo de 'Mis preferencias' que active la edición del campo de preferencias
+- El botón debe cambiar de texto para indicar que con dicho botón se debe guiardar los cambios realizados al campo de mis preferencias
+- El campo solo admite una capacidad máxima de 255 carácteres.
 
 ***
 
+### Caso de uso 4 - Cerrar ofertas
+**Como:** usuario ofertante<br/>
+**Quiero:** dar por finalizada momentáneamente una oferta creada por mi<br/>
+**Para:** que la oferta no sea visible para nuevos usuarios y no recibir nuevas postulaciones
 
+**Criterios de aceptación**
+- Debe haber un botón en cada oferta creada que cambie el estado de la oferta a cerrado con un ícono representativo de la acción
+- Debe haber una etiqueta de 'Cerrada' en dicha oferta cerrada para distinguirla del resto de ofertas creadas
+- Las ofertas cerradas no serán visibles en las búsquedas de ofertas para todos los usuarios 
+- La oferta cerrada puede volver a abrirse presionando el mismo botón de nuevo
+- Si un usuario pone de favorita una oferta que es cerrada posteriormente, debe haber una etiqueta indicando que esta cerrada y no podrá realizarse una postulación en la misma
+
+***
+
+### Caso de uso 5 - Sección de CVs procesados
+**Como:** usuario ofertante<br/>
+**Quiero:** una sección dedicada a los CVs recien recibidos y los CVs procesados<br/>
+**Para:** que ambos tipos de CVs esten separados y sea mas simple visualizarlos
+
+**Criterios de aceptación**
+- Para acceder a la sección de pendientes a ver o a los CVs procesados se debe utilizar una solapa en la parte superior del visor de CVs para cada sección
+- La sección de pendientes a ver solo contiene a los CVs que todavía no han pasado por la acción de rechazar postulación o considerar postulación
+- La sección de ya procesados contendrá los CVs que hayan pasado por la selección de una de las acciones posibles
+
+***
+
+### Caso de uso 6 - Guardar y eliminar CVs de postulaciones
+**Como:** usuario ofertante<br/>
+**Quiero:** poder eliminar CVs recibidos o resguardarlos en un sector aparte<br/>
+**Para:** tener un registro aparte de los cv que me interesen y descartar los que no me interese mantener
+
+**Criterios de aceptación**
+- Debe haber un botón con un ícono representativo para eliminar el CV deseado
+- La oferta debe dejar de aparecer en la oferta asociada pero puede aparecer en ofertas distintas donde se realizó la postulación
+- Debe haber un botón con el ícono representativo para guardar el CV deseado
+- Los dos botones deben aparecer cuando se realizó la primera acción de aceptar o rechazar el CV en la postulación realizada
+- Al guardar los CVs deben ser visibles para el ofertante en otra sección que no este atada a ninguna oferta
+- Los CVs guardados en la sección aparte pueden ser abiertos o ser eliminados sin importar si fue eliminado de la oferta asociada o no
+
+***
+
+### Caso de uso 7 - Testeo e2e para la postulación
+**Como:** desarrollador<br/>
+**Quiero:** comprobar la funcionalidad de postulación del lado del frontend<br/>
+**Para:** tener una mayor seguridad al implementar futuras features
+
+**Criterios de aceptación**
+- El test debe interactuar con los elementos de la UI de la app
+- El test debe ser repetible
+- Se debe loguear con un usuario Postulante, ir a la Home y realizar varias postulaciones
+
+***
+
+### Caso de uso 8 - Modo claro para la aplicación
+**Como:** usuario de la aplicación<br/>
+**Quiero:** una vista de la aplicación con colores claros<br/>
+**Para:** poder cambiar los colores de la aplicación según mi preferencia
+
+**Criterios de aceptación**
+- Debe haber una botonera que permita al usuario el cambio entre modo claro y oscuro
+- El fondo deberá ser de color blanco
+- Los usos de color naranja en la página se reemplazan por el color azul
+- Los usos de color aquamarine en la página se reemplazan por el color celeste
+
+***
+
+### Caso de uso 9 - Búsqueda de ofertas agilizada
+**Como:** usuario postulante<br/>
+**Quiero:** realizar búsquedas sin hacer uso de palabras claves para cada campo<br/>
+**Para:** poder realizar busquedas de ofertas de manera sencilla
+
+**Criterios de aceptación**
+- No se muestran las keywords debajo de la barra
+- La busqueda se hace utilizando elasticsearch o un motor de búsqueda similar
+- La busqueda se realiza en un tiempo acorde
+
+***
 
 ## Decisiones tomadas durante el sprint
 
-- 
+- Para incorporar los dos tipos de alertas a la aplicación buscamos posibles librerias que ofrezcan una alerta de fácil modificación e implementación, por lo que optamos por utilizar la libreria de '/material/Alert' por parte de '@mui', o sin abreviar 'Material UI'
+
+-
