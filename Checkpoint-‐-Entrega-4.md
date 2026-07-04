@@ -135,7 +135,8 @@ Por último, se decidió incorporar al sprint funcionalidades/carácteristicas a
 
 **Criterios de aceptación**
 - No se muestran las keywords debajo de la barra
-- La busqueda se hace utilizando elasticsearch o un motor de búsqueda similar
+- La busqueda se hace utilizando busqueda de texto (sin keywords) incluyendo las descripciones
+- Los resultados se ordenan de acuerdo a la relevancia de busqueda
 - La busqueda se realiza en un tiempo acorde
 
 ***
@@ -144,4 +145,4 @@ Por último, se decidió incorporar al sprint funcionalidades/carácteristicas a
 
 - Para incorporar los dos tipos de alertas a la aplicación buscamos posibles librerias que ofrezcan una alerta de fácil modificación e implementación, por lo que optamos por utilizar la libreria de '/material/Alert' por parte de '@mui', o sin abreviar 'Material UI'
 
--
+- Para el testeo end to end, utilizamos Playwright con la integracion a agentes de Playwright MCP. Esto permitio definir rapidamente multiple escenarios de testeo basados en las funcionalidades implementadas, como asi tambien permitio actualizar rapidamente los tests luego de hacer cambios como incluir alertas de confirmacion, entre otras cosas, pudiendo aprovechar el framework.
