@@ -16,3 +16,9 @@ https://github.com/luchist/rapiempleo-doc-ttip-unq/wiki/Checkpoint-%E2%80%90-Ent
 
 - Checkpoint Entrega 4:
 https://github.com/luchist/rapiempleo-doc-ttip-unq/wiki/Checkpoint-%E2%80%90-Entrega-4
+
+- Modelo de entidades
+https://github.com/luchist/rapiempleo-doc-ttip-unq/wiki/Modelo-de-entidades-del-proyecto
+
+- Presentación final del proyecto
+[RapiEmpleo .pdf](https://github.com/user-attachments/files/29981998/RapiEmpleo.pdf)
