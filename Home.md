@@ -1,6 +1,6 @@
-Welcome to the rapiempleo-doc-ttip-unq wiki!
+Bienvenido a la wiki de RapiEmpleo!
 
-Documentation for each sprint done:
+Documentación de cada sprint:
 
 - Prueba de concepto: 
 https://github.com/luchist/rapiempleo-doc-ttip-unq/wiki/Prueba-de-Concepto
